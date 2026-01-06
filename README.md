@@ -1,2 +1,2 @@
-# Lerning
+# Learning
 My first repo
